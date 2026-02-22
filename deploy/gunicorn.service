@@ -1,0 +1,17 @@
+[Unit]
+Description=gunicorn daemon for Zomato AI Backend
+Requires=gunicorn.socket
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/var/www/openclaw/backend
+ExecStart=/var/www/openclaw/backend/venv/bin/gunicorn \
+          --access-logfile - \
+          --workers 3 \
+          --bind unix:/run/gunicorn.sock \
+          core.wsgi:application
+
+[Install]
+WantedBy=multi-user.target

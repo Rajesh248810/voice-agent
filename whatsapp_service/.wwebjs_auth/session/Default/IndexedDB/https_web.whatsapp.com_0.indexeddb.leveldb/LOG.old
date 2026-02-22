@@ -1,0 +1,17 @@
+2026/02/21-20:57:42.988 9dbc Reusing MANIFEST C:\Users\sahoo\OneDrive\Desktop\open claw project\business project\whatsapp_service\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/02/21-20:57:42.989 9dbc Recovering log #55
+2026/02/21-20:57:43.032 9dbc Reusing old log C:\Users\sahoo\OneDrive\Desktop\open claw project\business project\whatsapp_service\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000055.log 
+2026/02/21-20:58:06.414 3104 Level-0 table #61: started
+2026/02/21-20:58:06.434 3104 Level-0 table #61: 1061211 bytes OK
+2026/02/21-20:58:06.435 3104 Delete type=0 #55
+2026/02/21-20:58:46.403 3104 Compacting 1@1 + 4@2 files
+2026/02/21-20:58:46.488 3104 Generated table #62@1: 69732 keys, 2209091 bytes
+2026/02/21-20:58:46.555 3104 Generated table #63@1: 52262 keys, 2207399 bytes
+2026/02/21-20:58:46.609 3104 Generated table #64@1: 16924 keys, 1614945 bytes
+2026/02/21-20:58:46.609 3104 Compacted 1@1 + 4@2 files => 6031435 bytes
+2026/02/21-20:58:46.609 3104 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/02/21-20:58:46.610 3104 Delete type=2 #53
+2026/02/21-20:58:46.610 3104 Delete type=2 #54
+2026/02/21-20:58:46.610 3104 Delete type=2 #57
+2026/02/21-20:58:46.610 3104 Delete type=2 #58
+2026/02/21-20:58:46.610 3104 Delete type=2 #61
